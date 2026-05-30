@@ -37,7 +37,7 @@
 
 # sửa lỗi: 
 # Thông tin sản phẩm ban đầu
-product_info = ["SP001", "Áo polo nam", "Size L", 299000]
+product_info = ("SP001", "Áo polo nam", "Size L", 299000)
 
 # Lấy mã sản phẩm
 product_code = product_info[0]
@@ -49,7 +49,7 @@ product_name = product_info[1]
 product_length = len(product_info)
 
 # Cập nhật giá bán
-product_info[3] = 279000
+product_info = product_info[:3] + (279000,)
 
 print("Mã sản phẩm:", product_code)
 print("Tên sản phẩm:", product_name)
