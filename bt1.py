@@ -49,7 +49,11 @@ product_name = product_info[1]
 product_length = len(product_info)
 
 # Cập nhật giá bán
-product_info = product_info[:3] + (279000,)
+switch_list = list(product_info)
+
+switch_list[3] = 279000
+
+product_info = tuple(switch_list)
 
 print("Mã sản phẩm:", product_code)
 print("Tên sản phẩm:", product_name)
